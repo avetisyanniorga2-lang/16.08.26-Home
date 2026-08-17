@@ -1,0 +1,279 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    color: #222;
+}
+
+/* ================= HEADER ================= */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    height: 70px;
+    background-color: #111;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 60px;
+}
+
+nav h2 {
+    letter-spacing: 3px;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff4d6d;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    height: 600px;
+
+    background-image: url("https://images.unsplash.com/photo-1445205170230-053b83016050?w=1600");
+    background-size: cover;
+    background-position: center;
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    text-align: center;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-content button {
+    background-color: #ff4d6d;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 25px;
+}
+
+.hero-content button:hover {
+    transform: scale(1.05);
+}
+
+/* ================= PRODUCTS ================= */
+
+.products {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.products > h2 {
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+/* position: relative */
+
+.card {
+    width: 280px;
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+
+    position: relative;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin: 15px 0 8px;
+}
+
+.card p {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.card button {
+    background-color: #111;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.card button:hover {
+    background-color: #ff4d6d;
+}
+
+/* position: absolute */
+
+.badge {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+
+    background-color: #ff4d6d;
+    color: white;
+
+    padding: 7px 12px;
+    border-radius: 5px;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.badge.sale {
+    background-color: #111;
+}
+
+/* ================= ABOUT ================= */
+
+.about {
+    padding: 80px 60px;
+    text-align: center;
+    background-color: #eee;
+}
+
+.about h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* ================= CONTACT ================= */
+
+.contact {
+    padding: 80px 60px;
+    text-align: center;
+    background-color: white;
+}
+
+.contact h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    margin: 10px;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* ================= FIXED CHAT ================= */
+
+.chat {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+
+    width: 55px;
+    height: 55px;
+
+    border-radius: 50%;
+    background-color: #ff4d6d;
+    color: white;
+
+    font-size: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Bonus: Back to top */
+
+.top {
+    position: fixed;
+    right: 25px;
+    bottom: 90px;
+
+    width: 45px;
+    height: 45px;
+
+    background-color: #111;
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+    font-size: 22px;
+}
